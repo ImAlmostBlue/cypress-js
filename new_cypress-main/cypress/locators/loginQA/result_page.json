@@ -1,0 +1,7 @@
+{
+  "title": "#messageHeader",
+  "close": "#exitMessageButton > .exitIcon",
+  "footer": ".link",
+  "validation_message":"Нужно исправить проблему валидации",
+  "success_message":"Авторизация прошла успешно"
+}

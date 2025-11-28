@@ -1,0 +1,9 @@
+{
+    "right_login":"[user_login]",
+    "valid_login":"user@login.ru",
+    "invalid_login":"[invalid_user_login]",
+    "wrong_login":"[wrong_user_login]",
+    "uppercase_login":"[login_with_uppercases]",
+    "right_password":"[pass]",
+    "wrong_password":"[wrong_pass]"
+}

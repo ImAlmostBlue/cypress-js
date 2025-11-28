@@ -1,0 +1,9 @@
+{
+    "right_email":"[user_email]",
+    "right_password":"[user_pass]",
+    "card_number":"[card_number]",
+    "card_expires":"[card_expires]",
+    "card_code":"[cvv_code]",
+    "card_name":"[owner_name]",
+    "push_sms_code":"[sms_code]"
+}
